@@ -1,0 +1,55 @@
+name: Build mod jar
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: 7.3.3
+      - name: Build mod from source zip
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          shopt -s nullglob
+          archives=( *.zip )
+          if [ ${#archives[@]} -eq 0 ]; then
+            echo 'No source ZIP found in repository root.' >&2
+            exit 1
+          fi
+          for archive in "${archives[@]}"; do
+            destination="source-${archive%.zip}"
+            mkdir -p "$destination"
+            unzip -q "$archive" -d "$destination"
+            found_project=false
+            for project in "$destination"/*/; do
+              if [ -f "$project/build.gradle" ]; then
+                found_project=true
+                (cd "$project" && gradle build --no-daemon)
+                cp "$project"build/libs/*.jar out/
+              fi
+            done
+            if [ "$found_project" = false ]; then
+              echo "No Gradle project found inside $archive." >&2
+              exit 1
+            fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aura-rng-mod
+          path: out/*.jar
+          if-no-files-found: error
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Build ${{ github.run_number }}
+          files: out/*.jar
