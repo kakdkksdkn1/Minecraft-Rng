@@ -1,6 +1,8 @@
 name: Build mod jar
 on:
   push:
+    paths:
+      - '*.zip'
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,6 +28,7 @@ jobs:
             echo 'No source ZIP found in repository root.' >&2
             exit 1
           fi
+          release_version=''
           for archive in "${archives[@]}"; do
             destination="source-${archive%.zip}"
             mkdir -p "$destination"
@@ -34,6 +37,20 @@ jobs:
             for project in "$destination"/*/; do
               if [ -f "$project/build.gradle" ]; then
                 found_project=true
+                if [ ! -f "$project/gradle.properties" ]; then
+                  echo "Missing gradle.properties in $project." >&2
+                  exit 1
+                fi
+                project_version=$(sed -n 's/^mod_version=//p' "$project/gradle.properties" | head -n 1)
+                if [ -z "$project_version" ]; then
+                  echo "Missing mod_version in $project/gradle.properties." >&2
+                  exit 1
+                fi
+                if [ -n "$release_version" ] && [ "$release_version" != "$project_version" ]; then
+                  echo 'Source projects have different mod versions.' >&2
+                  exit 1
+                fi
+                release_version="$project_version"
                 (cd "$project" && gradle build --no-daemon)
                 cp "$project"build/libs/*.jar out/
               fi
@@ -43,6 +60,7 @@ jobs:
               exit 1
             fi
           done
+          echo "MOD_VERSION=$release_version" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         with:
           name: aura-rng-mod
@@ -51,6 +69,6 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Aura RNG
+          name: Aura RNG ${{ env.MOD_VERSION }}v
           body: 'Credits: kakdkksdkn'
           files: out/*.jar
