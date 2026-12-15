@@ -72,9 +72,11 @@ jobs:
           name: Aura RNG ${{ env.MOD_VERSION }}v
           body: |
             ## New Update
-            Latest changes and improvements for Aura RNG.
+            - Added Aura Ore that generates underground and a Coin Dash mini-game in the hub.
+            - Added aurora ribbons, meteors, event music, and new armor, potion, and shard art.
+            - Added goals and balance updates, plus fixes for armor rendering and hub stability.
 
-            **Tags:** `New Update` `Gameplay Update` `Fabric Mod`
+            **Tags:** `New Update` `Exploration` `Mini-Game` `Visuals` `Bug Fixes`
 
             **Credits:** kakdkksdkn
           files: out/*.jar
