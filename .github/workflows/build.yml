@@ -70,5 +70,12 @@ jobs:
         with:
           tag_name: build-${{ github.run_number }}
           name: Aura RNG ${{ env.MOD_VERSION }}v
-          body: 'Credits: kakdkksdkn'
+          body: |
+            ## New Update
+            - Fight the Aura Guardian boss and earn rewards.
+            - Trade auras and essence with other players.
+
+            **Tags:** `New Update` `Boss Fight` `Player Trading`
+
+            **Credits:** kakdkksdkn
           files: out/*.jar
