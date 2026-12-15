@@ -72,10 +72,9 @@ jobs:
           name: Aura RNG ${{ env.MOD_VERSION }}v
           body: |
             ## New Update
-            - Fight the Aura Guardian boss and earn rewards.
-            - Trade auras and essence with other players.
+            Latest changes and improvements for Aura RNG.
 
-            **Tags:** `New Update` `Boss Fight` `Player Trading`
+            **Tags:** `New Update` `Gameplay Update` `Fabric Mod`
 
             **Credits:** kakdkksdkn
           files: out/*.jar
