@@ -72,11 +72,11 @@ jobs:
           name: Aura RNG ${{ env.MOD_VERSION }}v
           body: |
             ## New Update
-            - Added Aura Ore that generates underground and a Coin Dash mini-game in the hub.
-            - Added aurora ribbons, meteors, event music, and new armor, potion, and shard art.
-            - Added goals and balance updates, plus fixes for armor rendering and hub stability.
+            - Fixed the Aura Merchant so it opens the Codex Shop.
+            - Added the Nether Hub, End Outpost, and Deep Vault zones.
+            - Updated cutscenes to match aura themes and removed impact frames.
 
-            **Tags:** `New Update` `Exploration` `Mini-Game` `Visuals` `Bug Fixes`
+            **Tags:** `New Update` `New Zones` `Cutscene Update` `Quality of Life`
 
             **Credits:** kakdkksdkn
           files: out/*.jar
