@@ -72,11 +72,11 @@ jobs:
           name: Aura RNG ${{ env.MOD_VERSION }}v
           body: |
             ## New Update
-            - Fixed the Aura Merchant so it opens the Codex Shop.
-            - Added the Nether Hub, End Outpost, and Deep Vault zones.
-            - Updated cutscenes to match aura themes and removed impact frames.
+            - Added Edge Bloom and Star Bloom cutscenes for aura tiers 2 and 3.
+            - Added an Aura Settings screen with cutscene, display, gameplay, and language tabs.
+            - Added English, Brazilian Portuguese, and Spanish menu translations.
 
-            **Tags:** `New Update` `New Zones` `Cutscene Update` `Quality of Life`
+            **Tags:** `New Update` `Cutscenes` `Settings` `Languages`
 
             **Credits:** kakdkksdkn
           files: out/*.jar
