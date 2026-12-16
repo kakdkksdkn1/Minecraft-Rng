@@ -43,12 +43,10 @@ Default keyboard controls (you can rebind these in Minecraft's Controls menu):
 
 Server-operator commands include `/aura boss`, `/aura event`, `/aura luckevent`, `/aura hub`, and `/aura merchant`. See `/aura help` for details and permissions.
 
-## Credits
+## Credits and release history
 
-**Creator and credits: `kakdkksdkn`.**
+Created by **`kakdkksdkn`**. The first successful public build was on **December 13, 2026** ([GitHub Actions history](https://github.com/kakdkksdkn1/Minecraft-Rng/actions/runs/49163715115)). The repository's commits and build history provide dated records of its publication; keep those records available when sharing the project.
 
-## License and permissions
+## License
 
-**Copyright © 2026 kakdkksdkn. All rights reserved.** This project is source-available, not open source. No permission is granted to copy, modify, redistribute, or publish the code or mod without the creator's prior written permission.
-
-The GitHub repository is public, so people can view its files. Public visibility does not grant permission to reuse them. This notice does not change rights to third-party components or assets, which remain with their respective owners.
+Aura RNG is licensed under the **MIT License**. You may use, modify, and redistribute it, including commercially, provided you include the copyright and permission notice from the `LICENSE` file. Third-party code and assets remain subject to their own licenses and rights.
