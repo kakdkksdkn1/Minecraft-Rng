@@ -1,1 +1,54 @@
-# Minecraft-Rng
+# Aura RNG
+
+A Fabric mod for **Minecraft Java Edition 1.17.1**. Roll for auras, build your collection, improve your luck, and explore the Aura Hub.
+
+## What you can do
+
+- Roll for **119 auras** across different rarity tiers, with themed cutscenes and visual effects.
+- Use the Aura Codex to browse auras, buy upgrades, view goals, shop, and adjust visual settings.
+- Explore the Aura Hub and its six zones; find Aura Ore, collect shards and essence, and play Coin Dash.
+- Craft and use potions, aura armor, and boss sigils; challenge four bosses for rewards.
+- Trade auras and essence with another player, or join world events for bonuses and exclusive rewards.
+- Rebirth for permanent bonuses, earn goals, and choose a title.
+
+## Getting started
+
+You need Minecraft Java 1.17.1, Java 17, Fabric Loader, and Fabric API for Minecraft 1.17.1. Install the built `aura-rng-<version>.jar` in your Minecraft `mods` folder. This `.jar` is not for Minecraft Bedrock/mobile edition.
+
+The mod gives you an Aura Roller and Aura Codex when you first join. Use the controls below or type `/aura help` in-game.
+
+## Controls
+
+Default keyboard controls (you can rebind these in Minecraft's Controls menu):
+
+| Key | Action |
+| --- | --- |
+| R | Roll |
+| J | Open the Aura Codex |
+| G | Toggle auto-roll |
+| V | Quick roll |
+| K | Skip a cutscene |
+| `[` / `]` | Equip previous / next aura |
+| H | Toggle the HUD |
+
+## Useful commands
+
+- `/aura help` — show available commands
+- `/aura kit` — get an Aura Roller and Aura Codex
+- `/aura stats`, `/aura top`, `/aura list` — view your stats, leaderboard, and aura list
+- `/aura trade <player>` — request or accept a player trade
+- `/aura gift <player> essence <amount>` or `/aura gift <player> aura <index>` — give a player essence or an aura
+- `/aura rebirth` — view rebirth information; confirm with `/aura rebirth confirm`
+- `/aura title` — toggle your name title
+
+Server-operator commands include `/aura boss`, `/aura event`, `/aura luckevent`, `/aura hub`, and `/aura merchant`. See `/aura help` for details and permissions.
+
+## Credits
+
+**Creator and credits: `kakdkksdkn`.**
+
+## License and permissions
+
+**Copyright © 2026 kakdkksdkn. All rights reserved.** This project is source-available, not open source. No permission is granted to copy, modify, redistribute, or publish the code or mod without the creator's prior written permission.
+
+The GitHub repository is public, so people can view its files. Public visibility does not grant permission to reuse them. This notice does not change rights to third-party components or assets, which remain with their respective owners.
