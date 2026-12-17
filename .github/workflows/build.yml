@@ -2,7 +2,7 @@ name: Build mod jar
 on:
   push:
     paths:
-      - '*.zip'
+      - 'Aura-RNG*.zip'
   workflow_dispatch:
 permissions:
   contents: write
