@@ -1,4 +1,12 @@
-# Aura RNG
+# kakdkksdkn's FuMods
+
+A collection of Minecraft mods by **kakdkksdkn**. The first public Aura RNG build was released on December 13, 2026; dated releases and repository history record the project timeline.
+
+## Wreck City
+
+A Fabric 1.17.1 demolition game: tear down a floating city in timed rounds, earn money, build combos, upgrade destructive tools, and compete for MVP. It includes a shop, boss buildings, flying debris, collapse physics, camera shake, and an animated HUD. New players receive starter tools and supplies. Run `/shop`, `/money`, `/top`, `/kit`, or `/spawn`; `/city rebuild` requires operator permission. Both server and client should install the mod. See the [Wreck City project guide](https://github.com/kakdkksdkn1/Minecraft-Rng/blob/main/WreckCity-v2-Java17-Fabric-1.17.1-project.zip) and the Wreck City release for installation details.
+
+## Aura RNG
 
 A Fabric mod for **Minecraft Java Edition 1.17.1**. Roll for auras, build your collection, improve your luck, and explore the Aura Hub.
 
