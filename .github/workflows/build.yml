@@ -23,9 +23,9 @@ jobs:
           set -euo pipefail
           mkdir -p out
           shopt -s nullglob
-          archives=( *.zip )
+          archives=( Aura-RNG*.zip )
           if [ ${#archives[@]} -eq 0 ]; then
-            echo 'No source ZIP found in repository root.' >&2
+            echo 'No Aura RNG source ZIP found in repository root.' >&2
             exit 1
           fi
           release_version=''
