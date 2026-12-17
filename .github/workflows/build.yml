@@ -19,6 +19,8 @@ jobs:
         with:
           gradle-version: 7.3.3
       - name: Build mod from source zip
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           mkdir -p out
@@ -28,7 +30,15 @@ jobs:
             echo 'No Aura RNG source ZIP found in repository root.' >&2
             exit 1
           fi
-          release_version=''
+          latest_release=$(gh release list --repo "${GITHUB_REPOSITORY}" --limit 100 --json name --jq '[.[] | select(.name | startswith("Aura RNG "))][0].name // ""')
+          if [[ "$latest_release" =~ ^Aura\ RNG\ ([0-9]+)\.([0-9]+)(\.[0-9]+)?v$ ]]; then
+            major="${BASH_REMATCH[1]}"
+            minor="${BASH_REMATCH[2]}"
+            release_version="$major.$((minor + 1))"
+          else
+            echo "Could not determine the next Aura RNG version from '$latest_release'." >&2
+            exit 1
+          fi
           for archive in "${archives[@]}"; do
             destination="source-${archive%.zip}"
             mkdir -p "$destination"
@@ -46,11 +56,7 @@ jobs:
                   echo "Missing mod_version in $project/gradle.properties." >&2
                   exit 1
                 fi
-                if [ -n "$release_version" ] && [ "$release_version" != "$project_version" ]; then
-                  echo 'Source projects have different mod versions.' >&2
-                  exit 1
-                fi
-                release_version="$project_version"
+                sed -i "s/^mod_version=.*/mod_version=$release_version/" "$project/gradle.properties"
                 (cd "$project" && gradle build --no-daemon)
                 cp "$project"build/libs/*.jar out/
               fi
