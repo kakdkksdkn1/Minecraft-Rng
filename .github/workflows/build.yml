@@ -80,3 +80,15 @@ jobs:
 
             **Credits:** kakdkksdkn
           files: out/*.jar
+      - name: Delete older Aura RNG releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          current_tag="build-${GITHUB_RUN_NUMBER}"
+          old_tags=$(gh release list --repo "${GITHUB_REPOSITORY}" --limit 100 --json tagName,name --jq '.[] | select(.name | startswith("Aura RNG ")) | select(.tagName != "'$current_tag'") | .tagName')
+          for tag in $old_tags; do
+            echo "Deleting older Aura RNG release: $tag"
+            gh release delete "$tag" --repo "${GITHUB_REPOSITORY}" --cleanup-tag --yes
+          done
+
