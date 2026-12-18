@@ -1,76 +1,83 @@
 <div align="center">
 
-# kakdkksdkn's FuMods
+# ✨ kakdkksdkn's FuMods
 
-**A collection of chaotic, original Minecraft Java Edition mods by kakdkksdkn.**
+**Original Fabric mods for Minecraft Java Edition**
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.17.1-52a535?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/en-us/store/minecraft-java-edition)
-[![Fabric](https://img.shields.io/badge/Fabric-Minecraft_mods-c6a25f?style=for-the-badge)](https://fabricmc.net)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+Roll for auras. Build your empire. Tear down a city.
+
+[![Minecraft 1.17.1](https://img.shields.io/badge/Minecraft-1.17.1-52a535?style=flat-square&logo=minecraft&logoColor=white)](https://www.minecraft.net/en-us/store/minecraft-java-edition)
+[![Fabric](https://img.shields.io/badge/Mod%20loader-Fabric-c6a25f?style=flat-square)](https://fabricmc.net)
+[![Java 17](https://img.shields.io/badge/Java-17-orange?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+[Download the latest mods](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases/latest) · [Browse all releases](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases)
 
 </div>
 
-## FuMods
+---
 
-| Mod | Version | What it brings |
-| --- | --- | --- |
-| **[Aura RNG](#-aura-rng)** | `1.0.9v` | Roll for auras, cinematic reveals, upgrades, bosses, trading, rebirth, worlds, and goals |
-| **[Wreck City](#-wreck-city)** | `1.0.0v` | Timed demolition rounds, destructive tools, boss buildings, physics, cash, combos, and MVP |
+## The mods
+
+| Mod | The experience |
+| --- | --- |
+| **[Aura RNG](#-aura-rng)** | Roll and collect auras, unlock upgrades, explore worlds, trade with friends, and take on cinematic boss fights. |
+| **[Wreck City](#-wreck-city)** | Race the clock in a demolition sandbox: smash buildings, upgrade your tools, and compete for the top score. |
+
+Both mods are made for **Minecraft Java 1.17.1** using **Fabric**.
 
 ## ✨ Aura RNG
 
-Roll for rarities, collect auras, open the Aura Codex, and fight bosses across the Aura Hub.
+Chase rare auras and turn every roll into a moment. Aura RNG combines collection, progression, exploration, and a growing collection of visual effects.
 
-- 119 auras across many rarity tiers
-- Themed cinematic cutscenes and impact effects
-- Codex tabs for rolling, upgrades, index, shop, goals, and settings
-- Potions, armor, aura shards, merchant, world events, rebirth, and titles
-- Player trading, gifting, boss sigils, four bosses, and multiple world zones
-- Aura Settings with English, Brazilian Portuguese, and Spanish language options
+- **Roll & collect:** discover auras and equip your favorites.
+- **Upgrade your luck:** explore the animated upgrade tree and improve your rolling, aura effects, and progression.
+- **Make a world of it:** visit the Aura Hub, unlock new zones, and encounter world events.
+- **Build your endgame:** rebirth into the Click Simulator, where a personal tycoon plot, miners, conveyors, and upgrades turn clicks into a growing operation.
+- **Play together:** trade auras and essence, share gifts, and challenge bosses.
+- **Make it yours:** configure effects and cutscenes, choose a supported language, and use the Codex to explore your collection.
 
-**Requirements:** Minecraft Java 1.17.1, Java 17, Fabric Loader, and Fabric API 0.46.1+1.17.
+### Quick controls
 
-**Quick controls:** `R` roll · `J` Codex · `I` Settings · `G` auto-roll · `V` quick roll · `K` skip cutscene · `[` / `]` equip auras · `H` HUD
+| Key | Action |
+| --- | --- |
+| `R` | Roll |
+| `J` | Open the Aura Codex |
+| `I` | Open Aura Settings |
+| `G` | Toggle auto-roll |
+| `V` | Quick roll |
+| `K` | Skip a cutscene |
+| `[` / `]` | Equip the previous / next aura |
+| `H` | Toggle the HUD |
+| `B` | Open the Click Simulator menu |
 
-**Useful commands:** `/aura help`, `/aura kit`, `/aura stats`, `/aura top`, `/aura list`, `/aura trade`, `/aura gift`, `/aura rebirth`, `/aura title`
-
-[Download Aura RNG](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases/latest)
+Keys can be changed in Minecraft's Controls menu. For commands and in-game help, try `/aura help`.
 
 ## 🏗️ Wreck City
 
-Turn a floating city into a three-minute demolition challenge.
+Turn a floating city into a timed demolition challenge. Work through each round, earn cash, chain combos, and take down massive buildings.
 
-- Timed rounds, cash, combos, rankings, and MVP rewards
-- Sledgehammer, drill, wrecking ball, laser cutter, and TNT launcher
-- Shop upgrades for cash, blast radius, speed, and combos
-- MegaCorp Tower, Crimson Bank, and Mayor's Palace boss buildings
-- Flying debris, collapse physics, blood particles, camera shake, and animated HUD
-- Host with `/city rebuild`; players can use `/shop`, `/money`, `/top`, `/kit`, and `/spawn`
+- Smash structures with a sledgehammer, drill, wrecking ball, laser cutter, and TNT launcher.
+- Upgrade your tools and build bigger combos.
+- Face MegaCorp Tower, Crimson Bank, and Mayor's Palace.
+- Chase round scores, rankings, and MVP rewards amid flying debris and collapsing buildings.
 
-**Requirements:** Minecraft Java 1.17.1, Java 17, Fabric Loader, and Fabric API 0.46.1+1.17.
+Use `/city rebuild` to set up the arena; explore `/shop`, `/money`, `/top`, `/kit`, and `/spawn` in game.
 
-[Download Wreck City](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases/tag/wreck-city-build-1)
+## Install
 
-## 🚀 Installation
+1. Install **Minecraft Java Edition 1.17.1** and **Java 17**.
+2. Install **Fabric Loader** for Minecraft 1.17.1.
+3. Add the matching **Fabric API 0.46.1+1.17** jar to your `mods` folder.
+4. Download the regular mod `.jar` from the [latest releases](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases/latest) and put it in `mods`.
+5. Launch Minecraft with your Fabric profile.
 
-1. Install **Minecraft Java Edition 1.17.1**.
-2. Install **Java 17** and **Fabric Loader**.
-3. Put **Fabric API** in the Minecraft `mods` folder.
-4. Download the regular `.jar` for your chosen mod.
-5. Do **not** use the `-dev.jar` or `-sources.jar`—they are for developers.
+Use the regular `.jar`, not a `-dev.jar` or `-sources.jar`. For multiplayer, install the same mod version on the server and each connecting client.
 
-> **Server and multiplayer:** install the matching mod jar on the server and every client that joins.
+## Project notes
 
-## 📦 Releases
+- **Source projects:** the ZIP files in this repository contain the mod projects used for building.
+- **Compatibility:** Minecraft Java 1.17.1, Fabric Loader, Fabric API, and Java 17.
+- **License:** MIT. Third-party assets and code remain subject to their own licenses.
 
-The newest version of each mod is published on the [Releases page](https://github.com/kakdkksdkn1/kakdkksdkn-s-FuMods/releases). Old Aura RNG releases are automatically removed when a newer build is published.
-
-## 👤 Credits
-
-Created by **`kakdkksdkn`**.
-
-The first successful Aura RNG public build was released on **December 13, 2026**. GitHub commit and Actions history record the project timeline.
-
-## 📜 License
-
-Aura RNG and Wreck City are licensed under the [MIT License](LICENSE). Third-party code and assets remain subject to their respective licenses and rights.
+Created with care (and a little chaos) by **kakdkksdkn**.

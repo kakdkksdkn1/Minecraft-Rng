@@ -77,12 +77,11 @@ jobs:
           tag_name: build-${{ github.run_number }}
           name: Aura RNG ${{ env.MOD_VERSION }}v
           body: |
-            ## New Update
-            - Added Edge Bloom and Star Bloom cutscenes for aura tiers 2 and 3.
-            - Added an Aura Settings screen with cutscene, display, gameplay, and language tabs.
-            - Added English, Brazilian Portuguese, and Spanish menu translations.
+            ## Aura RNG
 
-            **Tags:** `New Update` `Cutscenes` `Settings` `Languages`
+            Fresh build of Aura RNG for Minecraft 1.17.1 and Fabric.
+
+            See the [project README](https://github.com/${{ github.repository }}#-aura-rng) for features, controls, requirements, and installation instructions.
 
             **Credits:** kakdkksdkn
           files: out/*.jar
